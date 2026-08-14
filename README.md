@@ -2,7 +2,7 @@
 
 ## About Me
 
-I am a Software Engineer with over 8 years of experience in technology, working across the entire software development lifecycle.
+I am a Software Engineer with over 9 years of experience in technology, working across the entire software development lifecycle.
 
 I started my career in Quality Assurance, progressed into Test Automation, and later moved into Software Development. This journey gave me a broad perspective on product quality, software engineering, and delivery processes, while also shaping the way I design and build reliable, scalable, and maintainable solutions.
 
