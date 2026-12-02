@@ -4,10 +4,6 @@
 
 I am a Software Engineer with over 9 years of experience in technology, working across the entire software development lifecycle.
 
-I started my career in Quality Assurance, progressed into Test Automation, and later moved into Software Development. This journey gave me a broad perspective on product quality, software engineering, and delivery processes, while also shaping the way I design and build reliable, scalable, and maintainable solutions.
-
-Over time, I took on increasing technical responsibilities and became a Tech Lead on strategic projects for major clients.
-
 ## Professional Experience
 
 I have worked with companies of different sizes, from startups to large organizations running enterprise ERP systems.
